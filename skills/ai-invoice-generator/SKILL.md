@@ -1,7 +1,7 @@
 ---
 name: ai-invoice-generator
 description: >-
-  Use when applying AI Invoice Generator: Generate itemized commercial invoices with tax/VAT calculations, payment terms, and print HTML. Tạo bảng kê hóa đơn thương mại chuyên nghiệp với tính thuế tự động và điều khoản thanh toán.
+  Use when you need to generate itemized commercial invoices with tax/VAT calculations, payment terms, and print HTML | Kích hoạt khi cần tạo bảng kê hóa đơn thương mại chuyên nghiệp với tính thuế tự động và điều khoản thanh toán.
 ---
 
 # AI Invoice Generator

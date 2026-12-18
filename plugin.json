@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-invoice-generator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Generate itemized commercial invoices with tax/VAT calculations, payment terms, and print HTML. Tạo bảng kê hóa đơn thương mại chuyên nghiệp với tính thuế tự động và điều khoản thanh toán. Target: Freelancers, SMEs, Finance / Doanh nghiệp nhỏ, Freelancer.",
+  "description": "Generate itemized commercial invoices with tax/VAT calculations, payment terms, and print | Tạo bảng kê hóa đơn thương mại chuyên nghiệp với tính thuế tự động và điều khoản thanh toán",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Create an itemized commercial invoice, service bill, or proforma invoice for a client",
